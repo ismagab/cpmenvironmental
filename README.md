@@ -1,32 +1,83 @@
-A simple [Next.js](https://nextjs.org) chatbot app to demonstrate the use of the Vercel AI Gateway with the [AI SDK](https://sdk.vercel.ai).
+# CPM Environmental – Next.js Landing Page
 
-## Getting Started
+Modern, responsive, multilingual landing page for cpmenvironmental.com.
 
-### One-time setup
+## ✨ Features
+- **Multilingual** – auto-detects browser language (English, Spanish, French)
+- **Animated loading screen** with progress bar
+- **Sticky navbar** with language switcher + mobile hamburger
+- **Hero** with parallax background, animated stats
+- **Services** section with hover cards and real Unsplash images
+- **About** section with image collage
+- **Projects carousel** with Embla (auto-scroll + dots)
+- **Why Us** grid with animated cards
+- **Contact** section with form + Google Maps embed
+- **WhatsApp floating button** (+1 415-535-5864) with pulse animation
+- **Scroll-reveal animations** on every section
+- **Wave dividers** between sections
+- **Footer** with service areas, links, legal info
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel-labs%2Fai-sdk-gateway-demo)
+## 🚀 Deploy to Vercel
 
-1. Clone this repository with the Deploy button above
-1. Install the [Vercel CLI](https://vercel.com/docs/cli) if you don't already have it
-1. Clone the repository you created above: `git clone <repo-url>`
-1. Link it to a Vercel project: `vc link` or `vc deploy`
+### Option A – Vercel CLI (fastest)
+```bash
+npm install -g vercel
+cd cpm-environmental
+npm install
+vercel --prod
+```
 
-### Usage
-1. Install packages with `pnpm i` (or `npm i` or `yarn i`) and run the development server with `vc dev`
-1. Open http://localhost:3000 to try the chatbot
+### Option B – GitHub + Vercel Dashboard
+1. Push this folder to a GitHub repo
+2. Go to https://vercel.com/new
+3. Import the repo
+4. Framework: **Next.js** (auto-detected)
+5. Click **Deploy**
 
-### FAQ
+### Option C – Vercel Dashboard drag-and-drop
+1. Run locally first: `npm install && npm run build`
+2. Zip the entire folder
+3. Go to https://vercel.com → drag-and-drop the zip
 
-1. If you prefer running your local development server directly rather than using `vc dev`, you'll need to run `vc env pull` to fetch the project's OIDC authentication token locally
-   1. the token expires every 12h, so you'll need to re-run this command periodically.
-   1. if you use `vc dev` it will auto-refresh the token for you, so you don't need to fetch it manually
-1. If you're linking to an existing, older project, you may need to enable the OIDC token feature in your project settings.
-   1. visit the project settings page (rightmost tab in your project's dashboard)
-   1. search for 'OIDC' in settings
-   1. toggle the button under "Secure Backend Access with OIDC Federation" to Enabled and click the "Save" button
+## 🏃 Run locally
+```bash
+npm install
+npm run dev
+# Open http://localhost:3000
+```
 
-## Authors
+## 📁 Project Structure
+```
+cpm-environmental/
+├── app/
+│   ├── layout.tsx       # Root layout + metadata
+│   ├── page.tsx         # Main page (entry point)
+│   └── globals.css      # Global styles + Tailwind
+├── components/
+│   ├── LoadingScreen.tsx
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── Services.tsx
+│   ├── About.tsx
+│   ├── ProjectsCarousel.tsx
+│   ├── WhyUs.tsx
+│   ├── Contact.tsx
+│   ├── Footer.tsx
+│   └── WhatsAppButton.tsx
+├── lib/
+│   └── i18n.ts          # All translations (EN/ES/FR)
+├── next.config.js
+├── tailwind.config.ts
+├── tsconfig.json
+├── vercel.json
+└── package.json
+```
 
-This repository is maintained by the [Vercel](https://vercel.com) team and community contributors. 
+## 🌍 Adding More Languages
+Edit `lib/i18n.ts` — add a new key under `translations` and add it to the `detectLang()` function.
 
-Contributions are welcome! Feel free to open issues or submit pull requests to enhance functionality or fix bugs.
+## 📞 Contact Info Configured
+- Phone: (415) 552-5511
+- Fax: (415) 543-6570
+- WhatsApp: +1 (415) 535-5864
+- Address: 1821 Union Street, San Francisco, CA 94123
