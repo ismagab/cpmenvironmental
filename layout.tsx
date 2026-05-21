@@ -4,15 +4,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "CPM Environmental Inc – Environmental Remediation & Construction Management",
   description:
-    "CPM Environmental Inc. (Cooper Pugeda Management) – California's trusted leader in environmental remediation, asbestos & lead abatement, demolition and construction management since 1993. San Francisco, Sacramento, Central Valley.",
+    "CPM Environmental Inc. (Cooper Pugeda Management) – California's trusted leader in environmental remediation, asbestos & lead abatement, demolition and construction management since 1993.",
   keywords:
     "asbestos abatement, lead abatement, environmental remediation, mold remediation, selective demolition, construction management, San Francisco, California, CPM Environmental",
-  openGraph: {
-    title: "CPM Environmental Inc",
-    description: "California's trusted environmental remediation and construction management company since 1993.",
-    type: "website",
-    url: "https://cpmenvironmental.com",
-  },
 };
 
 export default function RootLayout({
